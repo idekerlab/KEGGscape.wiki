@@ -1,1 +1,2 @@
-Welcome to the kgmlreader wiki!
+KGML Reader for Cytoscape 2.8
+
