@@ -19,4 +19,9 @@ Once you install this plugin, you can load KGML files just like other network fi
 ### Supported Pathway Files
 Currently, KGMLReader supports metabolic pathways only since KGML files does not include hand-drawn diagrams in other categories.
 
+### Get More Information about Compounds/Reactions
+You can right-click on compound/enzyme node to create link to full description of them.  Cytoscape automatically opens a web browser and display the page.
+
+
+
 ## Expand Maplink (Link to Other Pathway) Nodes
