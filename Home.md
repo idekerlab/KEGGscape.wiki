@@ -33,4 +33,4 @@ Then, Cytoscape automatically load the pathway data from KEGG web site and creat
 
 ![Nested link to pathway](https://github.com/cytoscape/kgmlreader/raw/master/docs/images/nested_pathway.png)
 
-You can switch the view to the linked pathway by selecting _**Nested Network-->Go to Nested Network**_.
+You can switch the view to the linked pathway by selecting _**Nested Network-->Go to Nested Network**_ in the right-click menu.
