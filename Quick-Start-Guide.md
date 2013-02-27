@@ -13,4 +13,4 @@ If you want to stop the background process, please check off **Automatic Annotat
 
 You can import maplink pathway without downloading the pathway kgml by yourself. To import the maplink pathway, please right-click the maplink node and click **import maplink pathway: maplink pathwayID and set as NNF from KEGG Options**
 
-![import maplink pathway](https://raw.github.com/cytoscape-apps/kgmlreader/master/images/turnOffTogoWS.png)
+![import maplink pathway](https://raw.github.com/cytoscape-apps/kgmlreader/master/images/importMaplinkPathway.png)
