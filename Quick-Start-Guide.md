@@ -9,4 +9,4 @@
 KGMLReader automatically import KEGG fields not in KGML in background.
 If you want to stop the background process, please check off **Automatic Annotation Import from TogoWS** from menubar **Plugins -> KEGG Browser -> Options**
 
-![text](images/turnOffTogoWS.png)
+![text](https://raw.github.com/cytoscape-apps/kgmlreader/master/images/turnOffTogoWS.png)
