@@ -16,12 +16,16 @@ In this point KEGGscape differs from following two KEGG related Cytoscape apps i
 ## What is the difference between KEGGscape and CyKEGGparser?
 CyKEGGparser currently does not support Global and overview maps, however CyKEGGparser has several additional features, if you have interest in these features please refer http://f1000research.com/articles/3-145/v1
 
+![](https://f1000researchdata.s3.amazonaws.com/manuscripts/4838/3151f06f-ccf4-46bd-baf4-f58bd5f3353d_figure1.gif)
+
 ## What is the difference between KEGGscape and CytoKegg?
 CytoKegg currently does not support signal trunsduction pathways, however CytoKegg has also several additional features, if you have interest in these features please refer http://www.mdpi.com/2073-4409/3/2/563/htm 
 
 ## Is there any limitations?
 Currently we don't support background image(like membrane or cellular compartment).
 We will talk KEGG people about this usage of background image information.
+
+![](https://f1000researchdata.s3.amazonaws.com/manuscripts/4838/3151f06f-ccf4-46bd-baf4-f58bd5f3353d_figure3.gif)
 
 ## Are there any examples for visualization with omics-data?
 foo
