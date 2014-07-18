@@ -1,23 +1,19 @@
-# KEGGscape User Manual
+# Introduction
 
-## Install
-KEGGscape app is available from Cytoscape App Manager.
-To install KEGGscape, you just need to open the manager (**Apps --> App Manager**) and select KEGGscape from the middle box.
+## What is KEGGscape?
+KEGGscape is an app for [Cytoscape3](http://www.cytoscape.org/).
+KEGGscape imports [KGML](http://www.kegg.jp/kegg/xml/) into Cytoscape, and construct KEGG pathway objects in Cytoscape.
 
-![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/appmanager.png)
+## What is the difference between Cytoscape+KEGGscape and the other KEGG pathway viewer?
 
-## Load KEGG Pathway Files
-### Where are the KGML Pathway files?
-KGML files are available from KEGG web site:
+## What is the difference between KEGGscape and CyKEGGparser?
 
-* [KEGG Pathway Database](http://www.kegg.jp/kegg/pathway.html)
+## What is the difference between KEGGscape and CytoKEGG?
 
-To download a KGML file, you need to click the pathway name, and then select a species name.  KEGG web application creates a link to KGML file on the top:
+## Is there any limitations?
 
-![download kgml](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/src/main/resources/docs/images/link_to_kgml.png)
+## Are there any examples for visualization with omics-data?
 
-### Load KGML File
-Once you install this plugin, you can load KGML files just like other network files.  Please select **File --> Import --> Network --> File...** and specify the KGML file in your disk.
+## To recap
 
-### Limitations
-KEGGscape does not support background hand-drawn diagrams(like compartment).
+
