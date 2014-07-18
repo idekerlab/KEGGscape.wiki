@@ -35,9 +35,6 @@ Transcriptome and Metabolome visualization examples are available.
 To duplicate the processes, please refer...
 
 ## To recap
-KEGGscape is
-- foo
-- bar
-- hoge
-- fuga
-
+KEGGscape
+- limits the function to reproduce KEGG pathway visual, and supports as many pathways as possible.
+- is designed to produce the effect in combination with other app or pipeline
