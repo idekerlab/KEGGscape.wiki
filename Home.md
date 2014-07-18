@@ -28,7 +28,13 @@ We will talk KEGG people about this usage of background image information.
 ![](https://f1000researchdata.s3.amazonaws.com/manuscripts/4838/3151f06f-ccf4-46bd-baf4-f58bd5f3353d_figure3.gif)
 
 ## Are there any examples for visualization with omics-data?
-foo
+Transcriptome and Metabolome visualization examples are available.
+To duplicate the processes, please refer...
 
 ## To recap
-bar
+KEGGscape is
+- foo
+- bar
+- hoge
+- fuga
+
