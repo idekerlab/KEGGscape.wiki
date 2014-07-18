@@ -2,7 +2,7 @@
 
 ## Install
 KEGGscape app is available from Cytoscape App Manager.
-To install KEGGscape, you just need to open the manager (Apps --> App Manager) and select KEGGscape from the middle box.
+To install KEGGscape, you just need to open the manager (**Apps --> App Manager**) and select KEGGscape from the middle box.
 
 ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/appmanager.png)
 
@@ -17,7 +17,7 @@ To download a KGML file, you need to click the pathway name, and then select a s
 ![download kgml](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/src/main/resources/docs/images/link_to_kgml.png)
 
 ### Load KGML File
-Once you install this plugin, you can load KGML files just like other network files.  Please select ** File --> Import --> Network --> File... ** and specify the KGML file in your disk.
+Once you install this plugin, you can load KGML files just like other network files.  Please select **File --> Import --> Network --> File...** and specify the KGML file in your disk.
 
 ### Supported Pathway Files
 Currently, KGMLReader supports metabolic pathways only since KGML files does not include hand-drawn diagrams in other categories.
