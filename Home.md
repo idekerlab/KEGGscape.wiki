@@ -4,13 +4,16 @@
 KEGGscape is an app for [Cytoscape3](http://www.cytoscape.org/).
 KEGGscape imports [KGML](http://www.kegg.jp/kegg/xml/) into Cytoscape, and construct KEGG pathway objects in Cytoscape.
 
-## What is the difference between Cytoscape+KEGGscape and the other KEGG pathway viewer?
-foo
+## What is the difference between Cytoscape+KEGGscape and the other KEGG pathway viewers?
+Cytoscape has many powerful additional apps, so you can combine your app choice and KEGG pathway. A good example for the combination is KEGGscape and [Enhanced Graphics](http://www.cgl.ucsf.edu/cytoscape/utilities3/enhancedcg.shtml)
+This combination enable users to map experimental datasets onto KEGG pathway.
+
+![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/intro-example.png)
 
 ## What is the difference between KEGGscape and CyKEGGparser?
-bar
+CyKEGGparser currently does not support Global and overview maps, however CyKEGGparser has several additional features (http://f1000research.com/articles/3-145/v1).
 
-## What is the difference between KEGGscape and CytoKEGG?
+## What is the difference between KEGGscape and CytoKegg?
 foo
 
 ## Is there any limitations?
@@ -21,4 +24,3 @@ foo
 
 ## To recap
 bar
-
