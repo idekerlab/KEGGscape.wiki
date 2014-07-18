@@ -11,6 +11,9 @@ This combination enable users to map experimental datasets onto KEGG pathway.
 ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/intro-example.png)
 
 **KEGGscape policy is ...**
+
+![](https://f1000researchdata.s3.amazonaws.com/manuscripts/4838/3151f06f-ccf4-46bd-baf4-f58bd5f3353d_figure2.gif)
+
 In this point KEGGscape differs from following two KEGG related Cytoscape apps in a fundamental way.
 
 ## What is the difference between KEGGscape and CyKEGGparser?
