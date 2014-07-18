@@ -10,14 +10,18 @@ This combination enable users to map experimental datasets onto KEGG pathway.
 
 ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/intro-example.png)
 
+KEGGscape policy is ...
+In this point KEGGscape differs from following two KEGG related Cytoscape apps in a fundamental way.
+
 ## What is the difference between KEGGscape and CyKEGGparser?
-CyKEGGparser currently does not support Global and overview maps, however CyKEGGparser has several additional features (http://f1000research.com/articles/3-145/v1).
+CyKEGGparser currently does not support Global and overview maps, however CyKEGGparser has several additional features, if you have interest in these features please refer http://f1000research.com/articles/3-145/v1
 
 ## What is the difference between KEGGscape and CytoKegg?
-foo
+CytoKegg currently does not support signal trunsduction pathways, however CytoKegg has also several additional features, if you have interest in these features please refer http://www.mdpi.com/2073-4409/3/2/563/htm 
 
 ## Is there any limitations?
-bar
+Currently we don't support background image(like membrane or cellular compartment).
+We will talk KEGG people about this usage of background image information.
 
 ## Are there any examples for visualization with omics-data?
 foo
