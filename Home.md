@@ -1,7 +1,10 @@
-# KGML Reader User Manual
+# KEGGscape User Manual
 
 ## Install
-KGML Reader plugin is available from Cytoscape Plugin Manager.  To install plugin, you just need to open the manager (Plugins-->Manage Plugins) and select KGMLReader plugin under _Network and Attribute I/O_ category.
+KEGGscape app is available from Cytoscape App Manager.
+To install KEGGscape, you just need to open the manager (Apps --> App Manager) and select KEGGscape from the middle box.
+
+![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/appmanager.png)
 
 ## Load KEGG Pathway Files
 ### Where are the KGML Pathway files?
@@ -11,10 +14,10 @@ KGML files are available from KEGG web site:
 
 To download a KGML file, you need to click the pathway name, and then select a species name.  KEGG web application creates a link to KGML file on the top:
 
-![download kgml](https://github.com/cytoscape/kgmlreader/raw/master/docs/images/link_to_kgml.png)
+![download kgml](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/src/main/resources/docs/images/link_to_kgml.png)
 
 ### Load KGML File
-Once you install this plugin, you can load KGML files just like other network files.  Please select **File-->Import-->Network (Multiple File Types)** and specify the KGML file in your disk (or remote file location as URL).
+Once you install this plugin, you can load KGML files just like other network files.  Please select ** File --> Import --> Network --> File... ** and specify the KGML file in your disk.
 
 ### Supported Pathway Files
 Currently, KGMLReader supports metabolic pathways only since KGML files does not include hand-drawn diagrams in other categories.
