@@ -28,4 +28,10 @@ wget http://rest.kegg.jp/get/eco00260/kgml -O eco00260.xml
 
 ## How to merge tables in microarray data and corrensponding KEGG pathway
 ### Export KEGG pathway table
-1. Open menubar **File --> Export --> Table...** and export **Node** table
+Open menubar **File --> Export --> Table...** and export **Node** table as keggnodes.csv
+
+### Preprocess T-test matrix
+Here we append a column for merging KEGG pathway and T-test matrix.
+To append a column please run following Python script.
+
+
