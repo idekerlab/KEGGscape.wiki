@@ -15,10 +15,13 @@ r = rowttests(eset, eset$strain)
 write.csv(r, file="ttest.csv")
 ```
 ## How to import the microarray data into Cytoscape
+
+* Import a pathway(eco00260), please refer https://github.com/idekerlab/KEGGscape/wiki/How-to-import-KGML-with-KEGGscape
+  * Here we use KEGG API to download eco00260 kgml quickly
 ```
 wget http://rest.kegg.jp/get/eco00260/kgml -O eco00260.xml
 ```
-
+* Next import ttest.csv with Cytoscape (menubar **File --> Import --> Table --> File...** and open eco00260.xml)
+* Import as unassigned table like this ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-ttest.png)
 
 ## How to merge tables in microarray data and corrensponding KEGG pathway
-
