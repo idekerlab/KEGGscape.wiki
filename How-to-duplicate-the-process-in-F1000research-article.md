@@ -4,6 +4,8 @@
 3. How to merge tables in microarray data and corrensponding KEGG pathway
 
 ## How to preprocess the microarray data in ecoliLeucine package
+Following R commands generates t-test results between two groups, mutants and controls, in a global expression profile.
+
 ```
 source("http://bioconductor.org/biocLite.R")
 biocLite(c("genefilter", "ecoliLeucine"))
