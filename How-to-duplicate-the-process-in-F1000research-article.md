@@ -15,6 +15,10 @@ r = rowttests(eset, eset$strain)
 write.csv(r, file="ttest.csv")
 ```
 ## How to import the microarray data into Cytoscape
+```
+wget http://rest.kegg.jp/get/eco00260/kgml -O eco00260.xml
+```
+
 
 ## How to merge tables in microarray data and corrensponding KEGG pathway
 
