@@ -27,3 +27,5 @@ wget http://rest.kegg.jp/get/eco00260/kgml -O eco00260.xml
 * Import as unassigned table like this ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-ttest.png)
 
 ## How to merge tables in microarray data and corrensponding KEGG pathway
+### Export KEGG pathway table
+1. Open menubar **File --> Export --> Table...** and export **Node** table
