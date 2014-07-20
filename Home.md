@@ -1,8 +1,7 @@
 # Introduction
 
 ## What is KEGGscape?
-KEGGscape is an app for [Cytoscape3](http://www.cytoscape.org/).
-KEGGscape imports [KGML](http://www.kegg.jp/kegg/xml/) into Cytoscape, and construct KEGG pathway objects in Cytoscape.
+KEGGscape is a [Cytoscape](http://www.cytoscape.org/) App for version 3.x series.  It supports KEGG pathway files in [KGML](http://www.kegg.jp/kegg/xml/) format, and reproduces KEGG pathway diagram as a standard network object in Cytoscape.
 
 ## What is the difference between Cytoscape+KEGGscape and the other KEGG pathway viewers?
 Cytoscape has many powerful additional apps, so you can combine your app choice and KEGG pathway. A good example for the combination is KEGGscape and [Enhanced Graphics](http://www.cgl.ucsf.edu/cytoscape/utilities3/enhancedcg.shtml)
