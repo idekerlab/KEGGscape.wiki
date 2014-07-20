@@ -70,4 +70,9 @@ ttest4pathway.close()
 * Click **Import Table From File** icon and open ttest4pathway.csv
 * Import as unassigned table like this ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-ttest.png)
 
-## How to merge tables for microarray data and KEGG pathway
+## Merging tables for microarray data and KEGG pathway
+* Click menubar(**Tools --> Merge --> Tables...**), and set like following image.
+![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/merge-setting.png)
+
+## Vizmapping T-test P-values to the KEGG Pathway
+* 
