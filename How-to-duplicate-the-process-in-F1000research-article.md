@@ -72,6 +72,7 @@ ttest4pathway.close()
 
 ## How to merge tables for microarray data and KEGG pathway
 
-
+- foo
+- bar
 
 
