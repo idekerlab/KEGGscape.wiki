@@ -52,16 +52,17 @@ with open('ttest.csv') as ttest:
                 for keggrow in keggreader:
                     kegg_match = bnumber_re.findall(keggrow[1])
                     if len(kegg_match) > 0:
-                        lines.append(','.join(ttestrow) + ',' + keggrow[1] + '\n')
+                        lines.append(','.join(ttestrow) + ',' + keggrow[-1] + '\n')
 
 ttest4pathway = open('ttest4pathway.csv', 'w')
 
 ttestheader = open('ttest.csv').readline().strip()
-keggheader = open('keggnode.csv').readline().split(',')[1]
+keggheader = open('keggnode.csv').readline().split(',')[-1]
 
 ttest4pathway.write(ttestheader + ',' + keggheader + '\n')
 ttest4pathway.writelines(set(lines))
 ttest4pathway.close()
+
 ```
 
 # How to integrate Pathway and T-test result in Cytoscape
