@@ -77,3 +77,5 @@ ttest4pathway.close()
 ## Vizmapping T-test P-values to the KEGG Pathway
 Click **Style** from **Control Panel**, and Click **Show All** from **Properties**,and set Vizmap like this.
 ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/vizmap-setting.png)
+
+And you will get ![F1000Research Figure 4.](https://f1000researchdata.s3.amazonaws.com/manuscripts/4838/3151f06f-ccf4-46bd-baf4-f58bd5f3353d_figure4.gif)
