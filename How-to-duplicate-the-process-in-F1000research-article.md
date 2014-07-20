@@ -1,9 +1,19 @@
 # Outlines
-1. How to preprocess the microarray data in ecoliLeucine package
-2. How to import the microarray data into Cytoscape
-3. How to merge tables in microarray data and corrensponding KEGG pathway
+1. Importing KEGG pathway and Exporting KEGG node table
+2. Preprocessing the microarray data in ecoliLeucine package
+3. How to integrate Pathway and T-test result in Cytoscape
 
-## How to preprocess the microarray data in ecoliLeucine package
+# Importing KEGG pathway and Exporting KEGG node table
+- Import a pathway(eco00260), please refer https://github.com/idekerlab/KEGGscape/wiki/How-to-import-KGML-with-KEGGscape
+  * Here we use KEGG API to download eco00260 kgml quickly
+```
+wget http://rest.kegg.jp/get/eco00260/kgml -O eco00260.xml
+```
+- Next export the KEGG pathway **node table** (menubar **File --> Export --> Table...**), here we export the node table as **keggnode.csv"".
+
+# Preprocessing the microarray data in ecoliLeucine package
+
+## Preprocessing with R(bioconductor)
 Following R commands generates t-test results between two groups, mutants and controls, in a global expression profile. Here we filtered the T-test results (with threshold p.value < 0.05).
 
 ```R
@@ -17,21 +27,8 @@ r = rowttests(eset, eset$strain)
 filtered = r[r$p.value < 0.05,]
 write.csv(filtered, file="ttest.csv")
 ```
-## How to import the microarray data into Cytoscape
 
-* Import a pathway(eco00260), please refer https://github.com/idekerlab/KEGGscape/wiki/How-to-import-KGML-with-KEGGscape
-  * Here we use KEGG API to download eco00260 kgml quickly
-```
-wget http://rest.kegg.jp/get/eco00260/kgml -O eco00260.xml
-```
-* Next import ttest.csv with Cytoscape (menubar **File --> Import --> Table --> File...** and open eco00260.xml)
-* Import as unassigned table like this ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-ttest.png)
-
-## How to merge tables in microarray data and corrensponding KEGG pathway
-### Export KEGG pathway table
-Open menubar **File --> Export --> Table...** and export **Node** table as keggnodes.csv
-
-### Preprocess T-test matrix
+## Preprocessing T-test matrix with Python
 Here we append a column for merging KEGG pathway and T-test matrix.
 To append a column please run following Python script.
 This Python script generates a table named **ttest4pathway.csv**.
@@ -67,7 +64,14 @@ ttest4pathway.writelines(set(lines))
 ttest4pathway.close()
 ```
 
-### Importing T-test matrix for KEGG pathway
-Open menubar ()
+# How to integrate Pathway and T-test result in Cytoscape
+
+## Importing T-test result for KEGG pathway
+* Next import ttest4pathway.csv with Cytoscape (menubar **File --> Import --> Table --> File...** and open ttest4pathway.csv)
+* Import as unassigned table like this ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-ttest.png)
+
+## How to merge tables for microarray data and KEGG pathway
+
+
 
 
