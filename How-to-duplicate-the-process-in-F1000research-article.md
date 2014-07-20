@@ -34,6 +34,7 @@ Open menubar **File --> Export --> Table...** and export **Node** table as keggn
 ### Preprocess T-test matrix
 Here we append a column for merging KEGG pathway and T-test matrix.
 To append a column please run following Python script.
+This Python script generates a table named **ttest4pathway.csv**.
 
 ```python
 import csv
@@ -65,4 +66,8 @@ ttest4pathway.write(ttestheader + ',' + keggheader + '\n')
 ttest4pathway.writelines(set(lines))
 ttest4pathway.close()
 ```
+
+### Importing T-test matrix for KEGG pathway
+Open menubar ()
+
 
