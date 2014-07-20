@@ -4,7 +4,7 @@
 3. How to merge tables in microarray data and corrensponding KEGG pathway
 
 ## How to preprocess the microarray data in ecoliLeucine package
-Following R commands generates t-test results between two groups, mutants and controls, in a global expression profile. Here we filtered the T-test results with threshold p.value < 0.05
+Following R commands generates t-test results between two groups, mutants and controls, in a global expression profile. Here we filtered the T-test results (with threshold p.value < 0.05).
 
 ```
 source("http://bioconductor.org/biocLite.R")
