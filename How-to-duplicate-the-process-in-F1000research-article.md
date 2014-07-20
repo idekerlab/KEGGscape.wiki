@@ -75,4 +75,5 @@ ttest4pathway.close()
 ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/merge-setting.png)
 
 ## Vizmapping T-test P-values to the KEGG Pathway
-* 
+Click **Style** from **Control Panel**, and Click **Show All** from **Properties**,and set Vizmap like this.
+![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/vizmap-setting.png)
