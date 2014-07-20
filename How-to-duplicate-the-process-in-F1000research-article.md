@@ -14,7 +14,8 @@ library("genefilter")
 data("ecoliLeucine")
 eset = rma(ecoliLeucine)
 r = rowttests(eset, eset$strain)
-write.csv(r, file="ttest.csv")
+filtered = r[r$p.value < 0.05,]
+write.csv(filtered, file="ttest.csv")
 ```
 ## How to import the microarray data into Cytoscape
 
