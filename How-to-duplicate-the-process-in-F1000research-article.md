@@ -6,7 +6,7 @@
 ## How to preprocess the microarray data in ecoliLeucine package
 Following R commands generates t-test results between two groups, mutants and controls, in a global expression profile. Here we filtered the T-test results (with threshold p.value < 0.05).
 
-```
+```R
 source("http://bioconductor.org/biocLite.R")
 biocLite(c("genefilter", "ecoliLeucine"))
 library("ecoliLeucine")
@@ -34,7 +34,7 @@ Open menubar **File --> Export --> Table...** and export **Node** table as keggn
 ### Preprocess T-test matrix
 Here we append a column for merging KEGG pathway and T-test matrix.
 To append a column please run following Python script.
-```
+```python
 import csv
 import re
 
