@@ -20,7 +20,7 @@ wget http://rest.kegg.jp/get/ath00020/kgml -O ath00020.xml
  - Please install Enhanced Graphics app from menubar **Apps --> App Manager**
 - Click **Create New Column** icon in **Table Panel** to append a column for Enhanced Graphics app like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/create-column4enhancedgraphics.png)
  - Here we named the column as **chart**.
- - Fill the cell like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/cell4enhancedgraphics.png)
+ - Fill the metabolome profile mapped cell **barchart: attributelist="ld20t14,ld20t16,ld20t20,ld20t24,ld20t28,ld20t32,ld20t36,ld20t40,ld20t44,ld20t48,ld20t52,ld20t56,ld20t60,ld20t64,ld20t68,ld20t72" colorlist="up:red,down:blue" showlabels="false"** like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/cell4enhancedgraphics.png)
 - Click **Style** in **Control Panel**, and click **Show All** from **Properties** pull down menu
  - Un-check the **Fit Custom Graphics to node** option
  - Set properties like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/vizmap-enhancedgraphics.png)
