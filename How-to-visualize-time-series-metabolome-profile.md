@@ -1,0 +1,26 @@
+# How to visualize time-series metabolome profile
+Here we visualize a time-series metabolome profile from [C Espinoza - ‎2010](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0014101)
+
+## Importing KEGG Arabidopsis Thaliana TCA cycle.
+- Import a pathway(ath00020), please refer https://github.com/idekerlab/KEGGscape/wiki/How-to-import-KGML-with-KEGGscape
+  - We recommend you use KEGG API to download kgml quickly
+```
+wget http://rest.kegg.jp/get/ath00020/kgml -O ath00020.xml
+```
+
+## Importing a time-series metabolome profile
+- Download the table from [here](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/data/light-dark-20.csv)
+- And import this table by clicking **Import Table From File** and open **light-dark-20.csv** like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-metabolome.png)
+
+## Merging KEGG pathway table and metabolome profile table
+- Click menubar(**Tools --> Merge --> Tables...**) and set like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/merge-metabolome.png)
+
+## Vizmap time-series profile with Enhanced Graphics app
+- We use [Enhanced Graphics app](http://www.cgl.ucsf.edu/cytoscape/utilities3/enhancedcg.shtml) to Vizmap metabolome time-series barchart to KEGG compound.
+ - Please install Enhanced Graphics app from menubar **Apps --> App Manager**
+- Click **Create New Column** icon in **Table Panel** to append a column for Enhanced Graphics app like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/create-column4enhancedgraphics.png)
+ - Here we named the column as **chart**.
+ - Fill the cell like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/cell4enhancedgraphics.png)
+- Click **Style** in **Control Panel**, and click **Show All** from **Properties** pull down menu
+ - Un-check the **Fit Custom Graphics to node** option
+ - Set properties like
