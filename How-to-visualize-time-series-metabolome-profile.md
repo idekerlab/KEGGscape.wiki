@@ -24,3 +24,5 @@ wget http://rest.kegg.jp/get/ath00020/kgml -O ath00020.xml
 - Click **Style** in **Control Panel**, and click **Show All** from **Properties** pull down menu
  - Un-check the **Fit Custom Graphics to node** option
  - Set properties like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/vizmap-enhancedgraphics.png)
+
+finally you can get ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/metabolome-visualization.png)
