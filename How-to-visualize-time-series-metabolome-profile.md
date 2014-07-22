@@ -1,5 +1,5 @@
 # How to visualize time-series metabolome profile
-Here we visualize a time-series metabolome profile from following paper(and we added KEGG compound ID information to their data).
+Here we visualize a time-series metabolome profile from following paper.
 
 [Espinoza, Carmen, et al. "Interaction with diurnal and circadian regulation results in dynamic metabolic and transcriptional changes during cold acclimation in Arabidopsis." PloS one 5.11 (2010): e14101.](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0014101)
 
@@ -11,7 +11,7 @@ wget http://rest.kegg.jp/get/ath00020/kgml -O ath00020.xml
 ```
 
 ## Importing a time-series metabolome profile
-- Download the table from [here](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/data/light-dark-20.csv)
+- Download the table from [here](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/data/light-dark-20.csv). This data is taken from Espinoza's paper. We added KEGG compound ID to Espinoza's paper with [MetMask](http://metmask.sourceforge.net/). For detailed information, please refer to [Redestig, Henning, et al. "Consolidating metabolite identifiers to enable contextual and multi-platform metabolomics data analysis." BMC bioinformatics 11.1 (2010): 214.](http://www.biomedcentral.com/1471-2105/11/214)
 - And import this table by clicking **Import Table From File** and open **light-dark-20.csv** like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-metabolome.png)
 
 ## Merging KEGG pathway table and metabolome profile table
