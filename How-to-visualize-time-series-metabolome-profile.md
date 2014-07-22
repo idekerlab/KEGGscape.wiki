@@ -1,7 +1,7 @@
 # How to visualize time-series metabolome profile
 Here we visualize a time-series metabolome profile from [C Espinoza - ‎2010](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0014101)
 
-## Importing KEGG Arabidopsis Thaliana TCA cycle.
+## Importing KEGG Arabidopsis thaliana TCA cycle.
 - Import a pathway(ath00020), please refer https://github.com/idekerlab/KEGGscape/wiki/How-to-import-KGML-with-KEGGscape
   - We recommend you use KEGG API to download kgml quickly
 ```
