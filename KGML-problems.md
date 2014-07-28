@@ -1,0 +1,1 @@
+* KGML does NOT support edges between compound-compound in ordinary(NOT global) pathway? (for example in 00260)
