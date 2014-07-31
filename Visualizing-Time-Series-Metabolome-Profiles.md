@@ -1,6 +1,9 @@
-Here we visualize a time-series metabolome profile from following paper.
+## Introduction
+This is a step-by-step instruction how to visualize time-series metabolome profiles with Cytoscape.  This workflow was used for the following paper:
 
 [Espinoza, Carmen, et al. "Interaction with diurnal and circadian regulation results in dynamic metabolic and transcriptional changes during cold acclimation in Arabidopsis." PloS one 5.11 (2010): e14101.](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0014101)
+
+----
 
 ## Importing KEGG Arabidopsis thaliana TCA cycle.
 - Import a pathway(ath00020), please refer https://github.com/idekerlab/KEGGscape/wiki/How-to-import-KGML-with-KEGGscape
