@@ -1,4 +1,3 @@
-# How to visualize time-series metabolome profile
 Here we visualize a time-series metabolome profile from following paper.
 
 [Espinoza, Carmen, et al. "Interaction with diurnal and circadian regulation results in dynamic metabolic and transcriptional changes during cold acclimation in Arabidopsis." PloS one 5.11 (2010): e14101.](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0014101)
