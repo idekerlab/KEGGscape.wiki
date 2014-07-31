@@ -36,13 +36,19 @@ wget http://rest.kegg.jp/get/ath00020/kgml -O ath00020.xml
 
 * Set column name to **chart**
 * Fill the cells with chart generation instruction:
+
 ````
 barchart:attributelist="ld20t14,ld20t16,ld20t20,ld20t24,ld20t28,ld20t32,ld20t36,ld20t40,ld20t44,ld20t48,ld20t52,ld20t56,ld20t60,ld20t64,ld20t68,ld20t72" colorlist="up:red,down:blue" showlabels="false"
 ````
 
 ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/cell4enhancedgraphics.png)
-- Click **Style** in **Control Panel**, and click **Show All** from **Properties** pull down menu
- - Un-check the **Fit Custom Graphics to node** option
- - Set properties like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/vizmap-enhancedgraphics.png)
 
-finally you can get ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/metabolome-visualization.png)
+* Click **Style** tab in **Control Panel**, and select **Show All** from **Properties** pull down menu
+  * Uncheck the **Fit Custom Graphics to node** option
+  * Set properties for Custom Graphics:
+
+![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/vizmap-enhancedgraphics.png)
+
+* Finally, you will get the view like the following:
+
+![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/metabolome-visualization.png)
