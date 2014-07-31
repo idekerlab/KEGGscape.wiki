@@ -17,19 +17,30 @@ wget http://rest.kegg.jp/get/ath00020/kgml -O ath00020.xml
   * This data is from Espinoza's paper.
   * We added KEGG compound ID to Espinoza's data with [MetMask](http://metmask.sourceforge.net/).
   * For more information, please refer to [Redestig, Henning, et al. "Consolidating metabolite identifiers to enable contextual and multi-platform metabolomics data analysis." BMC bioinformatics 11.1 (2010): 214.](http://www.biomedcentral.com/1471-2105/11/214)
-* Import this table by clicking **Import Table From File** menu and open **light-dark-20.csv** like
+* Import this table by clicking **Import Table From File** menu and open **light-dark-20.csv**:
+
 
 ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-metabolome.png)
 
-## Merging KEGG pathway table and metabolome profile table
-- Click menubar(**Tools --> Merge --> Tables...**) and set like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/merge-metabolome.png)
+### Merging KEGG Pathway and Metabolome Profile
+* Click menu bar (**Tools --> Merge --> Tables...**) and select the following options:
 
-## Vizmap time-series profile with Enhanced Graphics app
-- We use [Enhanced Graphics app](http://www.cgl.ucsf.edu/cytoscape/utilities3/enhancedcg.shtml) to Vizmap metabolome time-series barchart to KEGG compound.
- - Please install Enhanced Graphics app from menubar **Apps --> App Manager**
-- Click **Create New Column** icon in **Table Panel** to append a column for Enhanced Graphics app like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/create-column4enhancedgraphics.png)
- - Here we named the column as **chart**.
- - Fill the metabolome profile mapped cell **barchart: attributelist="ld20t14,ld20t16,ld20t20,ld20t24,ld20t28,ld20t32,ld20t36,ld20t40,ld20t44,ld20t48,ld20t52,ld20t56,ld20t60,ld20t64,ld20t68,ld20t72" colorlist="up:red,down:blue" showlabels="false"** like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/cell4enhancedgraphics.png)
+![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/merge-metabolome.png)
+
+### Create Visual Style with EnhancedGraphics App
+* [EnhancedGraphics app](http://www.cgl.ucsf.edu/cytoscape/utilities3/enhancedcg.shtml) is required to create custom Visual Style for metabolome time-series barchart.
+* Install EnhancedGraphics app from menu bar: **Apps --> App Manager**
+* Click **Create New Column** icon in **Table Panel** to create a new column for EnhancedGraphics app:
+
+![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/create-column4enhancedgraphics.png)
+
+* Set column name to **chart**
+* Fill the cells with chart generation instruction:
+````
+barchart:attributelist="ld20t14,ld20t16,ld20t20,ld20t24,ld20t28,ld20t32,ld20t36,ld20t40,ld20t44,ld20t48,ld20t52,ld20t56,ld20t60,ld20t64,ld20t68,ld20t72" colorlist="up:red,down:blue" showlabels="false"
+````
+
+![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/cell4enhancedgraphics.png)
 - Click **Style** in **Control Panel**, and click **Show All** from **Properties** pull down menu
  - Un-check the **Fit Custom Graphics to node** option
  - Set properties like ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/vizmap-enhancedgraphics.png)
