@@ -38,7 +38,7 @@ wget http://rest.kegg.jp/get/ath00020/kgml -O ath00020.xml
 * Fill the cells with chart generation instruction:
 
 ````
-barchart:attributelist="ld20t14,ld20t16,ld20t20,ld20t24,ld20t28,ld20t32,ld20t36,ld20t40,ld20t44,ld20t48,ld20t52,ld20t56,ld20t60,ld20t64,ld20t68,ld20t72" colorlist="up:red,down:blue" showlabels="false"
+barchart: attributelist="ld20t14,ld20t16,ld20t20,ld20t24,ld20t28,ld20t32,ld20t36,ld20t40,ld20t44,ld20t48,ld20t52,ld20t56,ld20t60,ld20t64,ld20t68,ld20t72" colorlist="up:gray,zero:gray,down:gray" showlabels="false" range="-0.3,0.3"
 ````
 
 ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/cell4enhancedgraphics.png)
