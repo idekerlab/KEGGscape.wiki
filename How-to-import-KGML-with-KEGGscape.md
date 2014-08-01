@@ -17,7 +17,7 @@ To download a KGML file, you need to click the pathway name, and then select a s
 ![download kgml](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/src/main/resources/docs/images/link_to_kgml.png)
 
 ### Load KGML File
-Once you install this plugin, you can load KGML files just like other network files.  Please select **File --> Import --> Network --> File...** and specify the KGML file in your disk.
+Once you install this plugin, you can load KGML files just like other network files.  Please select **File --> Import --> Network --> File...(or click Import Network From File icon)** and specify the KGML file in your disk.
 
 ### Limitations
 KEGGscape does not support background hand-drawn diagrams(like compartment).
