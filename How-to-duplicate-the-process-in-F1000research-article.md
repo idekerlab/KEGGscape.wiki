@@ -68,7 +68,7 @@ ttest4pathway.close()
 
 ## Importing T-test result for KEGG pathway
 * Click **Import Table From File** toolbar icon and open ttest4pathway.csv
-* Import as unassigned table like this ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-ttest.png)
+* Import **To an unassigned table** like this ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-ttest.png)
 
 ## Merging tables for microarray data and KEGG pathway
 * Click menubar(**Tools --> Merge --> Tables...**), and set like following image.
