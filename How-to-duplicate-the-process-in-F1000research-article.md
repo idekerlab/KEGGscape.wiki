@@ -67,7 +67,7 @@ ttest4pathway.close()
 # How to integrate Pathway and T-test result in Cytoscape
 
 ## Importing T-test result for KEGG pathway
-* Click **Import Table From File** icon and open ttest4pathway.csv
+* Click **Import Table From File** toolbar icon and open ttest4pathway.csv
 * Import as unassigned table like this ![](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/import-ttest.png)
 
 ## Merging tables for microarray data and KEGG pathway
