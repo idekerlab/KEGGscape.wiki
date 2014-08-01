@@ -9,7 +9,7 @@
 ```
 wget http://rest.kegg.jp/get/eco00260/kgml -O eco00260.xml
 ```
-- Click **Export Table to File** icon, here we export the node table as **keggnode.csv"".
+- Click **Export Table to File** icon, here we export the node table as **keggnode.csv**.
 
 # Preprocessing the microarray data in ecoliLeucine package
 
