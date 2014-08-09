@@ -52,3 +52,8 @@ barchart: attributelist="ld20t14,ld20t16,ld20t20,ld20t24,ld20t28,ld20t32,ld20t36
 * Finally, you will get the view like the following:
 
 ![this image](https://raw.githubusercontent.com/idekerlab/KEGGscape/develop/wiki/images/metabolome-visualization.png)
+
+## Duplicating the process with IPython Notebook
+
+However the view is a little bit different, you can duplicate the process with IPython Notebook.
+Please refer [introduction notebook](http://nbviewer.ipython.org/github/idekerlab/cy-rest-python/blob/develop/index.ipynb) and [this notebook for duplicating the process](http://nbviewer.ipython.org/github/idekerlab/cy-rest-python/blob/develop/advanced/CytoscapeREST_KEGG_time_series.ipynb).
