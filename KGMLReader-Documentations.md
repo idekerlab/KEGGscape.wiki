@@ -1,36 +1,18 @@
-# KGML Reader User Manual
+## KGMLReader plugin is compatible with Cytoscape 2.8.3.
 
-## Install
-KGML Reader plugin is available from Cytoscape Plugin Manager.  To install plugin, you just need to open the manager (Plugins-->Manage Plugins) and select KGMLReader plugin under _Network and Attribute I/O_ category.
+1. download kgmlreader-*.jar from [Cytoscape app store](http://apps.cytoscape.org/apps/kgmlreader)
+2. copy kgmlreader-*.jar to _plugins_ folder under Cytoscape home directory.
+3. run Cytoscape
+4. import kgmlreader from menubar(File -> Import -> Network (Multiple File Types))
+5. input KGML REST URL for example, **http://rest.kegg.jp/get/hsa00010/kgml**
 
-## Load KEGG Pathway Files
-### Where are the KGML Pathway files?
-KGML files are available from KEGG web site:
+KGMLReader automatically import KEGG fields not in KGML in background.
+If you want to stop the background process, please check off **Automatic Annotation Import from TogoWS** from menubar **Plugins -> KEGG Browser -> Options**
 
-* [KEGG Pathway Database](http://www.kegg.jp/kegg/pathway.html)
+![check off automatic annotation import](https://raw.github.com/idekerlab/kgmlreader/master/images/turnOffTogoWS.png)
 
-To download a KGML file, you need to click the pathway name, and then select a species name.  KEGG web application creates a link to KGML file on the top:
+You can import maplink pathway without downloading the pathway kgml by yourself. To import the maplink pathway, please right-click the maplink node and click **import maplink pathway: maplink pathwayID and set as NNF from KEGG Options**
 
-![download kgml](https://github.com/cytoscape/kgmlreader/raw/master/docs/images/link_to_kgml.png)
+![import maplink pathway](https://raw.github.com/idekerlab/kgmlreader/master/images/importMaplinkPathway.png)
 
-### Load KGML File
-Once you install this plugin, you can load KGML files just like other network files.  Please select **File-->Import-->Network (Multiple File Types)** and specify the KGML file in your disk (or remote file location as URL).
-
-### Supported Pathway Files
-Currently, KGMLReader supports metabolic pathways only since KGML files does not include hand-drawn diagrams in other categories.
-
-## Get More Information about Compounds/Reactions
-You can right-click on compound/enzyme node to create link to full description of them.  Cytoscape automatically opens a web browser and display the page.
-
-![link to compound](https://github.com/cytoscape/kgmlreader/raw/master/docs/images/link_to_compound.png)
-
-## Expand Maplink (Link to Other Pathway) Nodes
-Some of the nodes in KEGG pathways are Maplink, which are the links to other pathways.  You can load those pathways by right-click the node and select the following menu item:
-
-![link to pathway](https://github.com/cytoscape/kgmlreader/raw/master/docs/images/link_to_pathway.png)
-
-Then, Cytoscape automatically load the pathway data from KEGG web site and creates link to the new pathway from the node:
-
-![Nested link to pathway](https://github.com/cytoscape/kgmlreader/raw/master/docs/images/nested_pathway.png)
-
-You can switch the view to the linked pathway by selecting _**Nested Network-->Go to Nested Network**_ in the right-click menu.
+This import also sets Nested Network to the maplink node. Once import the maplink pathway, you can go to the maplink pathway by clicking **Go to Nested Network** from right-click menu **Nested Network**.
